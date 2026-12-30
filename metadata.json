@@ -1,0 +1,6 @@
+{
+  "name": "Telangana Water Hub",
+  "description": "An interactive drought-proofing and water conservation hub for Telangana featuring traditional and modern recharge methods, a groundwater aquifer simulator, regional rainfall data, and a rainwater harvesting calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
